@@ -57,7 +57,7 @@ For me, engineering is as much about thinking clearly as it is about writing cod
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,cpp,python,typescript,nodejs,nextjs,cs,kotlin,fastapi,android,dotnet,firebase,git,github,vscode,androidstudio&perline=8" alt="Technologies" />
+<img src="https://skillicons.dev/icons?i=java,cpp,python,typescript,nodejs,nextjs,cs,kotlin,fastapi,react,dotnet,firebase,git,github,vscode,androidstudio&perline=8" alt="Technologies" />
 
 </div>
 
