@@ -5,7 +5,7 @@
 
   **Software Engineering Student · AIUB, Bangladesh**
 
-  [LinkedIn](https://www.linkedin.com/in/abusofian-nashid-003472230/) · [GitHub](https://github.com/nashid64)
+  [LinkedIn](https://www.linkedin.com/in/abusofian-nashid-003472230/) · [Portfolio](https://portfolio-seven-delta-42.vercel.app/)
 
 </div>
 
@@ -78,9 +78,5 @@ Software Engineering · Backend Development · Android Development · Problem So
 **Thanks for stopping by.**
 
 Always curious. Always building.
-
-📫 **Email:** abusofiannashid64@gmail.com
-
-[LinkedIn](https://www.linkedin.com/in/abusofian-nashid-003472230/) · [GitHub](https://github.com/nashid64)
 
 </div>
