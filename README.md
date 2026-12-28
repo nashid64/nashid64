@@ -13,7 +13,7 @@
 
 ## A little about me
 
-I'm **Abu Sofian Nashid** (Nashid), a Computer Science student interested in building software and understanding how things work.
+I'm **Nashid**, a Computer Science student interested in building software and understanding how things work.
 
 I enjoy taking an unfamiliar problem, breaking it into smaller pieces, and figuring out a solution. Sometimes that means reading documentation, sometimes experimenting, and sometimes going down a rabbit hole I didn't expect.
 
