@@ -1,11 +1,11 @@
-
 <div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=27&duration=3500&pause=1200&color=2F81F7&center=true&vCenter=true&width=700&height=65&lines=Hi%2C+I'm+Nashid+%F0%9F%91%8B;I+learn+by+building.;Curious+by+nature.+Engineer+in+progress." alt="Hi, I'm Nashid" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=27&duration=3500&pause=1200&color=2F81F7&center=true&vCenter=true&width=700&height=65&lines=Hi%2C+I'm+Nashid+%F0%9F%91%8B;I+learn+by+building.;Curious+by+nature.+Engineer+in+progress." alt="Hi, I'm Abu Sofian Nashid" />
 
-  **Software Engineering Student · AIUB, Bangladesh**
+  **Abu Sofian Nashid — Software Engineering Student · AIUB, Bangladesh**
 
-  [LinkedIn](https://www.linkedin.com/in/abusofian-nashid-003472230/) · [Portfolio](https://portfolio-seven-delta-42.vercel.app/)
+  🌐 **Portfolio:** https://sofiannashid-horizon-headquarter.pages.dev/  
+  🔗 **LinkedIn:** [linkedin.com/in/abusofian-nashid](https://www.linkedin.com/in/abusofian-nashid-003472230/)
 
 </div>
 
@@ -13,7 +13,7 @@
 
 ## A little about me
 
-I'm Nashid, a Computer Science student interested in building software and understanding how things work.
+I'm **Abu Sofian Nashid** (Nashid), a Computer Science student interested in building software and understanding how things work.
 
 I enjoy taking an unfamiliar problem, breaking it into smaller pieces, and figuring out a solution. Sometimes that means reading documentation, sometimes experimenting, and sometimes going down a rabbit hole I didn't expect.
 
